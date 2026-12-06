@@ -1,0 +1,5 @@
+# Minimal dependencies - runs comfortably on a 4 GB RAM Windows 10 laptop.
+mcp>=1.2.0,<2.0     # official MCP SDK (FastMCP) - exposes the agent to Amber
+streamlit>=1.30     # demo frontend (demo_app.py)
+google-genai>=0.3.0 # optional: live gemini-2.5-flash mode (needs GEMINI_API_KEY)
+pydantic>=2.0       # structured input/output validation

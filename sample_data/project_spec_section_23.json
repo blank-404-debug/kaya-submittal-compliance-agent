@@ -1,0 +1,107 @@
+{
+  "document_name": "Project_Spec_Section_23_82_19_CRAH_Units.pdf",
+  "project": "Project Meridian - Hyperscale Data Center, Phase 2 (SYNTHETIC SAMPLE)",
+  "spec_section": "23 82 19 - Computer Room Air Conditioning (CRAH) Units",
+  "data_provenance": "SYNTHETIC SAMPLE DATA. Created by the team for hackathon demonstration only. Modeled on the public CSI MasterFormat Division 23 (HVAC) structure and typical published data-center CRAH requirements; every value below was written by us and does not come from any real client, project or vendor. No confidential data is used.",
+  "line_items": [
+    {
+      "id": "S-23-01",
+      "section": "23 82 19 - 2.1.A",
+      "page": 4,
+      "row": 12,
+      "parameter": "Cooling Capacity",
+      "requirement": "Net sensible cooling capacity shall be at least 500 kW at design conditions (24 C DB / 35% RH return air, 7 C supply chilled water).",
+      "expected_value": 500,
+      "unit": "kW",
+      "operator": ">="
+    },
+    {
+      "id": "S-23-02",
+      "section": "23 82 19 - 2.1.B",
+      "page": 4,
+      "row": 18,
+      "parameter": "Supply Airflow",
+      "requirement": "Supply airflow shall be at least 28,000 CFM per unit.",
+      "expected_value": 28000,
+      "unit": "CFM",
+      "operator": ">="
+    },
+    {
+      "id": "S-23-03",
+      "section": "23 82 19 - 2.2.C",
+      "page": 5,
+      "row": 7,
+      "parameter": "Electrical Supply",
+      "requirement": "Unit electrical supply shall be 415 V, 3-phase, 50 Hz.",
+      "expected_value": 415,
+      "unit": "V",
+      "operator": "=="
+    },
+    {
+      "id": "S-23-04",
+      "section": "23 82 19 - 2.3.A",
+      "page": 5,
+      "row": 21,
+      "parameter": "Fan Type",
+      "requirement": "Fans shall be EC (electronically commutated) plug fans with N+1 redundancy per unit.",
+      "expected_value": "EC plug fan",
+      "unit": null,
+      "operator": "=="
+    },
+    {
+      "id": "S-23-05",
+      "section": "23 82 19 - 2.4.B",
+      "page": 6,
+      "row": 9,
+      "parameter": "Filter Rating",
+      "requirement": "Filters shall be rated MERV 13 minimum per ASHRAE 52.2.",
+      "expected_value": 13,
+      "unit": "MERV",
+      "operator": ">="
+    },
+    {
+      "id": "S-23-06",
+      "section": "23 82 19 - 2.5.A",
+      "page": 6,
+      "row": 15,
+      "parameter": "Sound Level",
+      "requirement": "Sound power level shall not exceed 85 dBA at 1.5 m in free field at full load.",
+      "expected_value": 85,
+      "unit": "dBA",
+      "operator": "<="
+    },
+    {
+      "id": "S-23-07",
+      "section": "23 82 19 - 2.6.D",
+      "page": 7,
+      "row": 4,
+      "parameter": "Chilled Water Design Delta-T",
+      "requirement": "Chilled water design temperature rise shall be at least 8 K to support water-side economization.",
+      "expected_value": 8,
+      "unit": "K",
+      "operator": ">="
+    },
+    {
+      "id": "S-23-08",
+      "section": "23 82 19 - 1.6.A",
+      "page": 3,
+      "row": 22,
+      "parameter": "Delivery Lead Time",
+      "requirement": "Delivery to site shall not exceed 16 weeks after approved submittal.",
+      "expected_value": 16,
+      "unit": "weeks",
+      "operator": "<="
+    },
+    {
+      "id": "S-23-09",
+      "section": "23 82 19 - 1.5.B",
+      "page": 3,
+      "row": 10,
+      "parameter": "Warranty",
+      "requirement": "Parts warranty shall be at least 18 months from substantial completion.",
+      "expected_value": 18,
+      "unit": "months",
+      "operator": ">="
+    }
+  ]
+}

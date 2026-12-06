@@ -1,0 +1,80 @@
+{
+  "document_name": "Vendor_Submittal_CRAH-500_Series_RevB.pdf",
+  "vendor": "ApexAir Thermal Systems Pvt. Ltd. (SYNTHETIC SAMPLE VENDOR)",
+  "quote_reference": "QTN-2026-1148",
+  "data_provenance": "SYNTHETIC SAMPLE DATA. 'ApexAir Thermal Systems' is a fictional vendor created by the team for hackathon demonstration only; it is not a real company and the model number is invented for this sample. Values were written by us to exercise the agent: most comply, one deviates (sound level), and one required spec field (delivery lead time) is deliberately omitted so the human-handoff guardrail can be demonstrated. No confidential client or vendor data is used.",
+  "line_items": [
+    {
+      "spec_item_ref": "S-23-01",
+      "section": "Product Data Sheet, Sec. 3.1",
+      "page": 2,
+      "row": 5,
+      "parameter": "Cooling Capacity",
+      "offered_value": 520,
+      "unit": "kW"
+    },
+    {
+      "spec_item_ref": "S-23-02",
+      "section": "Product Data Sheet, Sec. 3.2",
+      "page": 2,
+      "row": 9,
+      "parameter": "Supply Airflow",
+      "offered_value": 29500,
+      "unit": "CFM"
+    },
+    {
+      "spec_item_ref": "S-23-03",
+      "section": "Product Data Sheet, Sec. 4.1",
+      "page": 3,
+      "row": 2,
+      "parameter": "Electrical Supply",
+      "offered_value": "415 V, 3-phase, 50 Hz",
+      "unit": "V"
+    },
+    {
+      "spec_item_ref": "S-23-04",
+      "section": "Product Data Sheet, Sec. 5.2",
+      "page": 4,
+      "row": 11,
+      "parameter": "Fan Type",
+      "offered_value": "EC plug fan",
+      "unit": null
+    },
+    {
+      "spec_item_ref": "S-23-05",
+      "section": "Product Data Sheet, Sec. 6.1",
+      "page": 4,
+      "row": 18,
+      "parameter": "Filter Rating",
+      "offered_value": "MERV 13",
+      "unit": "MERV"
+    },
+    {
+      "spec_item_ref": "S-23-06",
+      "section": "Acoustics Report, Sec. 2.3",
+      "page": 6,
+      "row": 3,
+      "parameter": "Sound Level",
+      "offered_value": 87,
+      "unit": "dBA"
+    },
+    {
+      "spec_item_ref": "S-23-07",
+      "section": "Product Data Sheet, Sec. 3.4",
+      "page": 2,
+      "row": 14,
+      "parameter": "Chilled Water Design Delta-T",
+      "offered_value": 8.5,
+      "unit": "K"
+    },
+    {
+      "spec_item_ref": "S-23-09",
+      "section": "Commercial Terms, Sec. 8.1",
+      "page": 9,
+      "row": 6,
+      "parameter": "Warranty",
+      "offered_value": 24,
+      "unit": "months"
+    }
+  ]
+}
